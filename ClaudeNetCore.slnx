@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TaskBoard.Core/TaskBoard.Core.csproj" />
+    <Project Path="src/TaskBoard.Cli/TaskBoard.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TaskBoard.Tests/TaskBoard.Tests.csproj" />
+  </Folder>
+</Solution>
